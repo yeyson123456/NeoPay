@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "139400968236",
+    "project_id": "neopay-d490d",
+    "storage_bucket": "neopay-d490d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:139400968236:android:c96a3021f6212e2b5d3989",
+        "android_client_info": {
+          "package_name": "com.example.neopay"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChbFnB6CjJJFJZh7J9Nu1S3eAvYiWtkXk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
